@@ -1,0 +1,103 @@
+Here is the complete HTML code for the Addition Calculator shown in your screenshot.
+
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition Calculator</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #2878c7;
+            margin-bottom: 40px;
+        }
+
+        input {
+            width: 90%;
+            padding: 20px 10px;
+            margin-bottom: 25px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            font-size: 18px;
+        }
+
+        button {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .add {
+            background: #07885d;
+        }
+
+        .reset {
+            background: #dc3545;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Addition Calculator</h1>
+
+        <input type="number" id="num1" placeholder="Number 1">
+
+        <input type="number" id="num2" placeholder="Number 2">
+
+        <input type="text" id="answer" placeholder="Answer" readonly>
+
+        <button class="add" onclick="addition()">Addition</button>
+
+        <button class="reset" onclick="reset()">Reset</button>
+
+    </div>
+
+    <script>
+        function addition() {
+            var a = Number(document.getElementById("num1").value);
+            var b = Number(document.getElementById("num2").value);
+
+            var result = a + b;
+
+            document.getElementById("answer").value = result;
+        }
+
+        function reset() {
+            document.getElementById("num1").value = "";
+            document.getElementById("num2").value = "";
+            document.getElementById("answer").value = "";
+        }
+    </script>
+
+</body>
+</html>
+```
